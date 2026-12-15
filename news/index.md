@@ -1,6 +1,8 @@
 # Changelog
 
-## DPI 2026.12
+## DPI 2026.3
+
+CRAN release: 2026-12-14
 
 - Removed the deprecated `fast.iamb` of `bnlearn` package from
   [`BNs_dag()`](https://psychbruce.github.io/DPI/reference/BNs_dag.md).
