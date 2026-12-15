@@ -25,3 +25,8 @@ Useful links:
 
 **Maintainer**: Han Wu Shuang Bao <baohws@foxmail.com>
 ([ORCID](https://orcid.org/0000-0003-3043-710X))
+
+Authors:
+
+- Han Wu Shuang Bao <baohws@foxmail.com>
+  ([ORCID](https://orcid.org/0000-0003-3043-710X))

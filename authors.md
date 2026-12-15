@@ -11,13 +11,13 @@ Source:
 [`DESCRIPTION`](https://github.com/psychbruce/DPI/blob/main/DESCRIPTION)
 
 Bao H (2026). *DPI: The Directed Prediction Index for Causal Direction
-Inference from Observational Data*. R package version 2026.2,
+Inference from Observational Data*. R package version 2026.3,
 <https://psychbruce.github.io/DPI/>.
 
     @Manual{,
       title = {DPI: The Directed Prediction Index for Causal Direction Inference from Observational Data},
       author = {Han Wu Shuang Bao},
       year = {2026},
-      note = {R package version 2026.2},
+      note = {R package version 2026.3},
       url = {https://psychbruce.github.io/DPI/},
     }

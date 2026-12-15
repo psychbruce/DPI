@@ -65,7 +65,6 @@ BNs_dag(
     - Others:
       `"`[`gs`](https://rdrr.io/pkg/bnlearn/man/constraint.html)`"`,
       `"`[`iamb`](https://rdrr.io/pkg/bnlearn/man/constraint.html)`"`,
-      `"`[`fast.iamb`](https://rdrr.io/pkg/bnlearn/man/constraint.html)`"`,
       `"`[`inter.iamb`](https://rdrr.io/pkg/bnlearn/man/constraint.html)`"`,
       `"`[`iamb.fdr`](https://rdrr.io/pkg/bnlearn/man/constraint.html)`"`
 
