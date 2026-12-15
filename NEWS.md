@@ -5,7 +5,7 @@ To-do list:
 - [ ] Allow for specification of exogenous variables in `DPI_dag()`.
 - [ ] Support non-linear and multilevel models.
 
-# DPI 2026.12
+# DPI 2026.3
 
 - Removed the deprecated `fast.iamb` of `bnlearn` package from `BNs_dag()`.
 
