@@ -1308,7 +1308,6 @@ print.cor.net = function(
 #'   - Others:
 #'     \code{"\link[bnlearn:gs]{gs}"},
 #'     \code{"\link[bnlearn:iamb]{iamb}"},
-#'     \code{"\link[bnlearn:fast.iamb]{fast.iamb}"},
 #'     \code{"\link[bnlearn:inter.iamb]{inter.iamb}"},
 #'     \code{"\link[bnlearn:iamb.fdr]{iamb.fdr}"}
 #' - (2) \link[bnlearn:score-based algorithms]{Score-based Algorithms}

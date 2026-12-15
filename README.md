@@ -8,7 +8,7 @@ The *Directed Prediction Index* (DPI) is a causal discovery method for observati
 
 <!-- badges: start -->
 
-[![CRAN-Version](https://www.r-pkg.org/badges/version/DPI?color=red)](https://CRAN.R-project.org/package=DPI) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/DPI?label=GitHub&color=orange)](https://github.com/psychbruce/DPI) [![R-CMD-check](https://github.com/psychbruce/DPI/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/psychbruce/DPI/actions/workflows/R-CMD-check.yaml) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/DPI)](https://CRAN.R-project.org/package=DPI) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/DPI?style=social)](https://github.com/psychbruce/DPI/stargazers)
+[![CRAN-Version](https://www.r-pkg.org/badges/version/DPI?color=red)](https://CRAN.R-project.org/package=DPI) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/DPI?label=GitHub&color=orange)](https://github.com/psychbruce/DPI) [![R-CMD-check](https://github.com/psychbruce/DPI/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/psychbruce/DPI/actions/workflows/R-CMD-check.yaml) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/DPI)](https://CRAN.R-project.org/package=DPI) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/DPI?style=social)](https://github.com/psychbruce/DPI)
 
 <!-- badges: end -->
 
@@ -24,8 +24,8 @@ Bruce H. W. S. Bao 包寒吴霜
 
 ## Citation
 
--   Bao, H. W. S. (2025). *DPI: The Directed Prediction Index for causal direction inference from observational data*. <https://doi.org/10.32614/CRAN.package.DPI>
--   Bao, H. W. S. (in preparation). *The Directed Prediction Index (DPI): Causal direction inference from relative endogeneity for multivariate observational data*. (Manuscript in preparation)
+- Bao, H. W. S. (2025). *DPI: The Directed Prediction Index for causal direction inference from observational data*. <https://doi.org/10.32614/CRAN.package.DPI>
+- Bao, H. W. S. (in preparation). *The Directed Prediction Index (DPI): Causal direction inference from relative endogeneity for multivariate data*. (Manuscript in preparation)
 
 ## Installation
 
@@ -166,20 +166,20 @@ Below we show that normalized penalty scores $\text{Sigmoid}(\frac{p}{\alpha})$ 
 
 This package also includes other functions helpful for exploring variable relationships and performing simulation studies.
 
--   Network analysis functions
+- Network analysis functions
 
-    -   `cor_net()`: Correlation and partial correlation networks.
+  - `cor_net()`: Correlation and partial correlation networks.
 
-    -   `BNs_dag()`: Directed acyclic graphs (DAGs) via Bayesian networks (BNs).
+  - `BNs_dag()`: Directed acyclic graphs (DAGs) via Bayesian networks (BNs).
 
--   Data simulation functions
+- Data simulation functions
 
-    -   `sim_data()`: Simulate data from a multivariate normal distribution.
+  - `sim_data()`: Simulate data from a multivariate normal distribution.
 
-    -   `sim_data_exp()`: Simulate experiment-like data with *independent* binary Xs.
+  - `sim_data_exp()`: Simulate experiment-like data with *independent* binary Xs.
 
--   Miscellaneous functions
+- Miscellaneous functions
 
-    -   `cor_matrix()`: Produce a symmetric correlation matrix from values.
+  - `cor_matrix()`: Produce a symmetric correlation matrix from values.
 
-    -   `p_to_bf()`: Convert *p* values to pseudo Bayes Factors ($\text{PseudoBF}_{10}$).
+  - `p_to_bf()`: Convert *p* values to pseudo Bayes Factors ($\text{PseudoBF}_{10}$).

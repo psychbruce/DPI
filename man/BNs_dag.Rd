@@ -38,7 +38,6 @@ Defaults to the most common algorithms: \code{"pc.stable"} (PC), \code{"hc"} (HC
 \item Others:
 \code{"\link[bnlearn:gs]{gs}"},
 \code{"\link[bnlearn:iamb]{iamb}"},
-\code{"\link[bnlearn:fast.iamb]{fast.iamb}"},
 \code{"\link[bnlearn:inter.iamb]{inter.iamb}"},
 \code{"\link[bnlearn:iamb.fdr]{iamb.fdr}"}
 }
@@ -101,7 +100,7 @@ Defaults to the most common algorithms: \code{"pc.stable"} (PC), \code{"hc"} (HC
 Return a list (class \code{bns.dag}) of Bayesian network results and \code{\link[qgraph:qgraph]{qgraph}} object.
 }
 \description{
-Directed acyclic graphs (DAGs) via Bayesian networks (BNs). It uses \code{\link[bnlearn:arc.strength]{bnlearn::boot.strength()}} to estimate the strength of each edge as its \emph{empirical frequency} over a set of networks learned from bootstrap samples. It computes (1) the probability of each edge (modulo its direction) and (2) the probabilities of each edge's directions conditional on the edge being present in the graph (in either direction). Stability thresholds are usually set as \code{0.85} for \emph{strength} (i.e., an edge appearing in more than 85\% of BNs bootstrap samples) and \code{0.50} for \emph{direction} (i.e., a direction appearing in more than 50\% of BNs bootstrap samples) (Briganti et al., 2023). Finally, for each chosen algorithm, it returns the stable Bayesian network as the final DAG.
+Directed acyclic graphs (DAGs) via Bayesian networks (BNs). It uses \code{\link[bnlearn:boot.strength]{bnlearn::boot.strength()}} to estimate the strength of each edge as its \emph{empirical frequency} over a set of networks learned from bootstrap samples. It computes (1) the probability of each edge (modulo its direction) and (2) the probabilities of each edge's directions conditional on the edge being present in the graph (in either direction). Stability thresholds are usually set as \code{0.85} for \emph{strength} (i.e., an edge appearing in more than 85\% of BNs bootstrap samples) and \code{0.50} for \emph{direction} (i.e., a direction appearing in more than 50\% of BNs bootstrap samples) (Briganti et al., 2023). Finally, for each chosen algorithm, it returns the stable Bayesian network as the final DAG.
 }
 \examples{
 \donttest{bn = BNs_dag(airquality, seed=1)

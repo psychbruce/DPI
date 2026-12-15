@@ -20,5 +20,10 @@ Useful links:
 \author{
 \strong{Maintainer}: Han Wu Shuang Bao \email{baohws@foxmail.com} (\href{https://orcid.org/0000-0003-3043-710X}{ORCID})
 
+Authors:
+\itemize{
+  \item Han Wu Shuang Bao \email{baohws@foxmail.com} (\href{https://orcid.org/0000-0003-3043-710X}{ORCID})
+}
+
 }
 \keyword{internal}
